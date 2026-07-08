@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>金廈風華 5 日遊</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            fuji: "#3B7AAE",
+            snow: "#FFFEFA",
+            warm: "#F1EEE8",
+            ink: "#263238",
+            blush: "#F8D8DC",
+            matcha: "#B9D8C2",
+            butter: "#FFE7A8"
+          },
+          boxShadow: {
+            soft: "0 14px 40px rgba(59,122,174,.18)"
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      color: #263238;
+      background:
+        radial-gradient(circle at 18px 18px, rgba(59,122,174,.16) 2px, transparent 3px),
+        radial-gradient(circle at 58px 52px, rgba(248,216,220,.8) 2px, transparent 3px),
+        linear-gradient(180deg, #fffefa 0%, #f1eee8 100%);
+      background-size: 72px 72px, 96px 96px, auto;
+    }
+    .glass {
+      backdrop-filter: blur(18px);
+      background: rgba(255,255,255,.82);
+    }
+    .tag {
+      border-radius: 999px;
+      padding: .28rem .62rem;
+      font-size: .75rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .category {
+      border-radius: 999px;
+      padding: .22rem .55rem;
+      font-size: .72rem;
+      font-weight: 800;
+      color: white;
+    }
+    .dotline:before {
+      content: "";
+      position: absolute;
+      left: 1.05rem;
+      top: 2.25rem;
+      bottom: -1rem;
+      width: 2px;
+      background: linear-gradient(#3B7AAE 50%, transparent 0);
+      background-size: 2px 10px;
+      opacity: .35;
+    }
+  </style>
+</head>
+
+<body class="pb-28">
+  <header id="top" class="relative overflow-hidden px-4 pt-5 pb-6">
+    <div class="absolute -right-16 -top-10 h-44 w-44 rounded-full bg-blush/70"></div>
+    <div class="absolute -left-14 top-24 h-32 w-32 rounded-full bg-matcha/70"></div>
+
+    <section class="relative mx-auto max-w-md rounded-[2rem] bg-fuji p-5 text-white shadow-soft">
+      <div class="flex items-center justify-between">
+        <span class="rounded-full bg-white/20 px-3 py-1 text-xs font-bold">莊頭北桃園區</span>
+        <i class="fa-solid fa-plane-departure text-2xl"></i>
+      </div>
+
+      <h1 class="mt-7 text-4xl font-black leading-tight tracking-wide">
+        金廈風華<br>
+        <span class="text-butter">5 日遊</span>
+      </h1>
+
+      <p class="mt-4 text-sm leading-7 text-white/90">
+        從金門到廈門，一次收藏戰地風情、閩南建築、土樓文化與城市海景。
+      </p>
+
+      <div class="mt-5 grid grid-cols-3 gap-2 text-center">
+        <div class="rounded-2xl bg-white/15 p-3">
+          <i class="fa-solid fa-calendar-days"></i>
+          <p class="mt-1 text-xs font-bold">9/17 出發</p>
+        </div>
+        <div class="rounded-2xl bg-white/15 p-3">
+          <i class="fa-solid fa-user-group"></i>
+          <p class="mt-1 text-xs font-bold">23 人成團</p>
+        </div>
+        <div class="rounded-2xl bg-white/15 p-3">
+          <i class="fa-solid fa-sack-dollar"></i>
+          <p class="mt-1 text-xs font-bold">$29,000 起</p>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main class="mx-auto max-w-md px-4">
+    <section id="flights" class="mb-5 rounded-[1.75rem] bg-white p-5 shadow-soft">
+      <div class="mb-4 flex items-center justify-between">
+        <h2 class="text-xl font-black text-fuji">航班資訊</h2>
+        <i class="fa-solid fa-ticket text-fuji"></i>
+      </div>
+
+      <div class="space-y-3 text-sm">
+        <div class="rounded-2xl bg-warm p-4">
+          <p class="font-black">2026/9/17（四） 松山 → 金門</p>
+          <p class="mt-1 text-slate-600">AE1296　11:50 起飛 / 13:10 抵達</p>
+        </div>
+        <div class="rounded-2xl bg-warm p-4">
+          <p class="font-black">2026/9/21（一） 金門 → 松山</p>
+          <p class="mt-1 text-slate-600">AE1270　13:50 起飛 / 15:00 抵達</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="price" class="mb-5 rounded-[1.75rem] bg-white p-5 shadow-soft">
+      <h2 class="mb-3 text-xl font-black text-fuji">合理報價</h2>
+      <div class="rounded-2xl bg-butter/70 p-4 text-sm leading-7">
+        <p><b>人數：</b>23 人以上，人數不足報價另議</p>
+        <p><b>團費：</b>$29,000 / 人，含小費</p>
+        <p><b>單人房差：</b>$4,500 / 人</p>
+      </div>
+    </section>
+
+    <section id="days" class="space-y-6"></section>
+  </main>
+
+  <nav class="fixed bottom-4 left-1/2 z-50 w-[92%] max-w-md -translate-x-1/2 rounded-full border border-white/70 glass px-3 py-2 shadow-soft">
+    <div class="grid grid-cols-4 text-center text-xs font-black text-slate-500">
+      <a href="#top" class="rounded-full py-2 text-fuji">
+        <i class="fa-solid fa-house block text-lg"></i>首頁
+      </a>
+      <a href="#flights" class="rounded-full py-2">
+        <i class="fa-solid fa-plane block text-lg"></i>交通
+      </a>
+      <a href="#days" class="rounded-full py-2">
+        <i class="fa-solid fa-map-location-dot block text-lg"></i>行程
+      </a>
+      <a href="#price" class="rounded-full py-2">
+        <i class="fa-solid fa-yen-sign block text-lg"></i>報價
+      </a>
+    </div>
+  </nav>
+
+  <script>
+    const categoryStyle = {
+      "食物": "bg-rose-400",
+      "活動": "bg-violet-500",
+      "購物": "bg-amber-500",
+      "景點": "bg-fuji",
+      "酒店": "bg-emerald-500",
+      "交通": "bg-slate-500"
+    };
+
+    const iconMap = {
+      "食物": "fa-utensils",
+      "活動": "fa-star",
+      "購物": "fa-bag-shopping",
+      "景點": "fa-camera-retro",
+      "酒店": "fa-bed",
+      "交通": "fa-van-shuttle"
+    };
+
+    const days = [
+      {
+        day: 1,
+        title: "松山出發・金門巡禮・船進廈門",
+        route: "松山 / 金門 AE1296 → 莒光樓 → 遠眺小金門與金烈大橋 → 石雕公園 → 金門特產巡禮 → 搭船往廈門",
+        meals: "早餐 X｜午餐 精緻餐盒｜晚餐 閩南風味餐",
+        hotel: "準五：廈門靈玲大酒店",
+        reminder: "👗 建議穿著：輕便上衣、好走球鞋，外搭薄外套。☀️ 天氣提示：金門海風明顯，搭船前後注意防風與保暖。",
+        spots: [
+          ["松山機場 / 金門尚義機場", "交通", ["#必拍"], "登機前可拍護照、登機證與行李箱平拍，抵達金門時補一張機場招牌作為旅程開場。"],
+          ["莒光樓", "景點", ["#必拍"], "站在廣場稍微壓低鏡頭，把樓體、綠地與天空一起收進畫面，會更有金門地標感。"],
+          ["金烈大橋遠眺", "景點", ["#必拍"], "用手機 2x 焦段拍橋線延伸感，人物站在畫面三分之一處，海天比例更舒服。"],
+          ["石雕公園", "景點", ["#必拍"], "找雕塑前景搭配遠方建築，使用人像模式讓石雕輪廓更立體。"],
+          ["金門麵線 / 一條根 / 貢糖巡禮", "購物", ["#必買", "#必吃"], "把伴手禮排成三角構圖，外盒、手拿試吃與招牌同框，最有採買感。"],
+          ["金門碼頭搭船往廈門", "交通", ["#必拍"], "上船前拍碼頭與海面，若陽光強可逆光拍剪影，旅程轉場感很漂亮。"],
+          ["廈門靈玲大酒店", "酒店", [], "抵達後拍大廳燈光或窗外夜景，作為第一晚收尾。"]
+        ]
+      },
+      {
+        day: 2,
+        title: "南普陀・沙坡尾・雙子塔・靈玲馬戲",
+        route: "廈門 → 南普陀寺 → 沙坡尾 → 演武大橋觀景平台 → 外觀廈門雙子塔 → 靈玲馬戲團動物王國 + 馬戲表演",
+        meals: "早餐 飯店享用｜午餐 鷺江風味餐｜晚餐 鮑魚盅",
+        hotel: "準五：廈門杏林灣希爾頓歡朋酒店",
+        reminder: "👗 建議穿著：明亮色系上衣、休閒褲裙與舒適鞋。☀️ 天氣提示：寺院與海邊行程多，建議帶帽子、防曬與小瓶水。",
+        spots: [
+          ["南普陀寺", "景點", ["#必拍"], "拍山門時站遠一點保持對稱，寺院內避免喧嘩，人物照以側身合掌或自然散步感最合適。"],
+          ["沙坡尾", "景點", ["#必拍", "#必吃"], "彩色老街與漁港很適合街拍，找牆面、店招或水岸倒影當背景。"],
+          ["演武大橋觀景平台", "景點", ["#必拍"], "用廣角拍橋面曲線與海岸線，人物靠欄杆但不要遮住橋線。"],
+          ["廈門雙子塔外觀", "景點", ["#必拍"], "手機切 0.5x 廣角，由低往上拍，雙塔會更有城市地標張力。"],
+          ["靈玲馬戲團動物王國", "活動", ["#必拍"], "園區門口與動物主題裝置很吸睛，可用連拍捕捉互動瞬間。"],
+          ["馬戲表演", "活動", ["#必拍"], "表演場內避免開閃光燈，調低曝光拍舞台光束，畫面更有戲劇感。"],
+          ["杏林灣希爾頓歡朋酒店", "酒店", [], "入住時可拍房卡與窗景，作為旅行日記素材。"]
+        ]
+      },
+      {
+        day: 3,
+        title: "漳州土樓文化巡禮",
+        route: "廈門 → 漳州 → 世界遺產華安土樓 → 二宜樓 → 南陽樓 → 東陽樓（含電瓶車）→ 廈門",
+        meals: "早餐 飯店享用｜午餐 土樓烤魚｜晚餐 海鮮自助餐",
+        hotel: "準五：廈門杏林灣希爾頓歡朋酒店",
+        reminder: "👗 建議穿著：大地色、白色或牛仔色系，搭平底鞋。☀️ 天氣提示：土樓區戶外步行較多，山區日夜溫差可能較明顯。",
+        spots: [
+          ["華安土樓", "景點", ["#必拍"], "先拍土樓外觀的圓弧線，再進內部拍天井仰角，兩張放一起很有故事。"],
+          ["二宜樓", "景點", ["#必拍"], "站在入口中線拍正面，或在天井中抬頭拍圓形天空，是最經典土樓角度。"],
+          ["南陽樓", "景點", ["#必拍"], "利用紅燈籠、木欄杆當前景，畫面會更有閩南生活味。"],
+          ["東陽樓", "景點", ["#必拍"], "拍建築轉型細節與窗格，適合做拼貼式旅行紀錄。"],
+          ["土樓烤魚", "食物", ["#必吃"], "上桌先拍整盤，再拍夾起魚肉的近照，熱氣與醬汁會讓照片更誘人。"],
+          ["土樓電瓶車", "交通", [], "坐車時可拍窗邊山景，但記得抓穩手機。"]
+        ]
+      },
+      {
+        day: 4,
+        title: "鼓浪嶼・曾厝垵・閩南傳奇秀",
+        route: "廈門 → 鼓浪嶼 → 萬國建築博物館 → 龍頭路商業街 → 小鼓浪嶼 → 曾厝垵 → 老院子景區 + 閩南傳奇秀",
+        meals: "早餐 飯店內享用｜午餐 同安封肉風味餐｜晚餐 薑母鴨風味餐",
+        hotel: "準五：廈門杏林灣希爾頓歡朋酒店",
+        reminder: "👗 建議穿著：韓系白襯衫、針織背心、長裙或寬褲，很適合街區拍照。☀️ 天氣提示：鼓浪嶼和曾厝垵步行時間長，防曬、雨傘與透氣鞋很重要。",
+        spots: [
+          ["鼓浪嶼", "景點", ["#必拍"], "沿海步道可拍紅瓦屋頂與藍海，人物背對鏡頭看海，很有旅行感。"],
+          ["萬國建築博物館", "景點", ["#必拍"], "拍建築時保持水平線，選拱門、窗格、樓梯當框景，復古感會很強。"],
+          ["龍頭路商業街", "購物", ["#必買", "#必吃"], "店招與小吃攤很密集，適合拍手拿小吃、伴手禮牆與人潮街景。"],
+          ["小鼓浪嶼", "景點", ["#必拍"], "找安靜巷弄拍半身照，背景保留紅磚與綠植，韓式清新感很容易出來。"],
+          ["曾厝垵", "購物", ["#必買", "#必吃", "#必拍"], "傍晚燈亮後拍街區最漂亮，食物照可用俯拍，人物照站在巷口燈牌旁。"],
+          ["老院子景區", "活動", ["#必拍"], "民俗園區適合拍復古街景，人物走動時連拍，照片會更自然。"],
+          ["閩南傳奇秀", "活動", ["#必拍"], "舞台照記得關閃光，用夜景或舞台模式，捕捉大場面燈光與服裝色彩。"]
+        ]
+      },
+      {
+        day: 5,
+        title: "金門特產巡禮・回到溫暖的家",
+        route: "09:00 搭船 / 09:30 抵達金門 → 金門特產巡禮一站：麵線、一條根、貢糖 → 金門 / 松山 AE1270",
+        meals: "早餐 飯店內享用｜午餐 滿漢全牛大餐｜晚餐 X",
+        hotel: "溫暖的家",
+        reminder: "👗 建議穿著：方便搭船與飛行的舒適套裝，行李留空間放伴手禮。☀️ 天氣提示：返程交通銜接多，請預留時間並留意船班、航班天候異動。",
+        spots: [
+          ["廈門碼頭搭船回金門", "交通", ["#必拍"], "用海面與船票拍一張返程紀念，畫面簡單但很有收尾感。"],
+          ["金門貢糖", "購物", ["#必買", "#必吃"], "把切面拍近一點，呈現酥鬆層次；也可拍整盒伴手禮排排站。"],
+          ["金門一條根", "購物", ["#必買"], "拍產品時加上手拿比例，讓長輩送禮感更明確。"],
+          ["金門麵線", "購物", ["#必買", "#必吃"], "麵線可拍竹盤或包裝細節，柔和自然光最能呈現手工質感。"],
+          ["滿漢全牛大餐", "食物", ["#必吃"], "先拍滿桌，再拍招牌牛肉料理特寫，適合做旅程最後一餐紀錄。"],
+          ["金門尚義機場 / 松山機場", "交通", [], "回程拍行李箱與伴手禮袋，當作 5 日旅程完美句點。"]
+        ]
+      }
+    ];
+
+    const container = document.querySelector("#days");
+
+    days.forEach((d) => {
+      const section = document.createElement("section");
+      section.className = "rounded-[1.75rem] bg-white p-5 shadow-soft";
+      section.innerHTML = `
+        <div class="mb-4 flex items-start gap-3">
+          <div class="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-blush text-lg font-black text-fuji">D${d.day}</div>
+          <div>
+            <h2 class="text-xl font-black text-fuji">${d.title}</h2>
+            <p class="mt-1 text-xs leading-5 text-slate-500">${d.route}</p>
+          </div>
+        </div>
+
+        <div class="mb-4 grid grid-cols-1 gap-2 text-xs">
+          <div class="rounded-2xl bg-warm p-3"><i class="fa-solid fa-bowl-rice mr-1 text-fuji"></i>${d.meals}</div>
+          <div class="rounded-2xl bg-warm p-3"><i class="fa-solid fa-bed mr-1 text-fuji"></i>${d.hotel}</div>
+        </div>
+
+        <div class="space-y-4">
+          ${d.spots.map((s, index) => `
+            <article class="dotline relative pl-10 ${index === d.spots.length - 1 ? "pb-0" : "pb-1"}">
+              <div class="absolute left-0 top-0 grid h-9 w-9 place-items-center rounded-full bg-fuji text-white shadow">
+                <i class="fa-solid ${iconMap[s[1]]} text-sm"></i>
+              </div>
+              <div class="rounded-3xl border border-slate-100 bg-snow p-4">
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="mr-auto font-black">${s[0]}</h3>
+                  <span class="category ${categoryStyle[s[1]]}">${s[1]}</span>
+                </div>
+                <div class="mt-3 flex flex-wrap gap-2">
+                  ${s[2].map(tag => {
+                    const color = tag === "#必吃" ? "bg-rose-100 text-rose-600" : tag === "#必買" ? "bg-amber-100 text-amber-700" : "bg-sky-100 text-fuji";
+                    return `<span class="tag ${color}">${tag}</span>`;
+                  }).join("")}
+                </div>
+                <p class="mt-3 text-sm leading-6 text-slate-600">
+                  <span class="font-black text-fuji">💡 拍照小技巧：</span>${s[3]}
+                </p>
+              </div>
+            </article>
+          `).join("")}
+        </div>
+
+        <div class="mt-5 rounded-3xl bg-fuji/10 p-4 text-sm leading-7">
+          <p class="font-black text-fuji">貼心提醒</p>
+          <p class="mt-1 text-slate-700">${d.reminder}</p>
+        </div>
+      `;
+      container.appendChild(section);
+    });
+  </script>
+</body>
+</html>
